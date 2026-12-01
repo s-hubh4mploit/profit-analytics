@@ -1,0 +1,26 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files and reports
+*_original.py
+ui_original/
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
